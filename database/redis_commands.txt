@@ -1,0 +1,23 @@
+# Start Redis server (Linux/Mac)
+sudo systemctl start redis-server
+# or
+redis-server
+
+# Start Redis (Windows)
+# Download Redis for Windows and run:
+redis-server.exe
+
+# Test Redis connection
+redis-cli ping
+
+# Monitor Redis operations
+redis-cli monitor
+
+# Check all keys
+redis-cli keys "*"
+
+# Check memory usage
+redis-cli info memory
+
+# Flush all data (be careful!)
+redis-cli flushall

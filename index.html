@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="welcome-container">
+            <h1>Welcome to User Management System</h1>
+            <p>Professional user management with Redis caching</p>
+            <div class="button-group">
+                <a href="register.html" class="btn-primary">Register</a>
+                <a href="login.html" class="btn-secondary">Login</a>
+            </div>
+            <div class="system-status">
+                <h3>System Status</h3>
+                <p>Redis: <span id="redisStatus">Checking...</span></p>
+                <p>Database: <span id="dbStatus">Connected</span></p>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
